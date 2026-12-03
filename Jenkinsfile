@@ -471,7 +471,7 @@ pipeline {
 
 
 
-                 commented this and added BELOW LINE bat "python run_tests.py ${params.TEST_SUITE}"
+                 //commented this and added BELOW LINE bat "python run_tests.py ${params.TEST_SUITE}"
                 bat "python -m pytest tests/ -v -m ${params.TEST_SUITE}"
             }
         }
